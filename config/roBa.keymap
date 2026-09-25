@@ -40,7 +40,7 @@
 
 &trackball_listener {
     input-processors = <&roba_typing_guard
-                        &zip_xy_scaler 5 2
+                        &zip_xy_scaler 3 2
                         &zip_temp_layer AML_MOUSE_LAYER AML_TIMEOUT_MS>;
 };
 
