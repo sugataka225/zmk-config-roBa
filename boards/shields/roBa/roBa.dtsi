@@ -124,6 +124,17 @@
         motion-threshold = <2>;
         status = "disabled";
     };
+
+    roba_pointer_accel: roba_pointer_accel {
+        compatible = "roba,input-processor-pointer-accel";
+        #input-processor-cells = <0>;
+        track-remainders;
+        base-gain-permille = <1500>;
+        max-gain-permille = <2500>;
+        half-speed-cps = <1200>;
+        idle-reset-ms = <80>;
+        status = "disabled";
+    };
 };
 
 &spi0 {

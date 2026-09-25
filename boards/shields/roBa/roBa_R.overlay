@@ -4,6 +4,10 @@
     status = "okay";
 };
 
+&roba_pointer_accel {
+    status = "okay";
+};
+
 &default_transform {
     col-offset = <6>;
 };

@@ -1,0 +1,16 @@
+description: Smooth speed-dependent pointer scaling without a movement deadzone
+compatible: "roba,input-processor-pointer-accel"
+include: ip_zero_param.yaml
+properties:
+  base-gain-permille:
+    type: int
+    required: true
+  max-gain-permille:
+    type: int
+    required: true
+  half-speed-cps:
+    type: int
+    required: true
+  idle-reset-ms:
+    type: int
+    required: true

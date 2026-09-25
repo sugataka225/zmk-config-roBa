@@ -27,8 +27,8 @@ assert 'tapping-term-ms = <200>;' in hold_tap
 assert 'quick-tap-ms = <0>;' in hold_tap, "Tap then hold must still activate scroll"
 assert 'hold-while-undecided' not in hold_tap and 'retro-tap' not in hold_tap
 assert re.search(r"scroll-layers\s*=\s*<5>\s*;", keymap), "Hold must target the driver's scroll layer"
-assert '&zip_xy_scaler 3 2' in keymap, "Pointer speed should be 1.5x"
+assert '&roba_pointer_accel' in keymap, "Trackball should use smooth speed-dependent scaling"
 shift_positions = {i for i, value in enumerate(base) if value.startswith("&mt_exit_AML_on_tap LEFT_SHIFT ")}
 assert shift_positions <= excluded, "Shift+pointer should preserve the mouse layer"
 assert excluded == mouse_positions | shift_positions, "Stale exclusions could block normal typing"
-print(f"mouse layer: {len(mouse_positions)} buttons and {len(shift_positions)} Shift keys protected; middle tap / scroll hold configured; pointer 1.5x")
+print(f"mouse layer: {len(mouse_positions)} buttons and {len(shift_positions)} Shift keys protected; middle tap / scroll hold configured; pointer acceleration enabled")
