@@ -54,6 +54,11 @@
             bindings = <&kp TAB>;
             key-positions = <1 0>;
         };
+
+        bt_layer {
+            bindings = <&mo 6>;
+            key-positions = <12 13>; // D + F
+        };
     };
 
     macros {
